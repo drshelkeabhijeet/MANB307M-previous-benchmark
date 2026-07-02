@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "76c78236-ea5c-49da-a7ff-1984fc66e6f4",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_04",
+  "lecture_title": "Paid Social Media Advertising (Meta and LinkedIn Ads)",
+  "duration_minutes": 120,
+  "target_co_ids": [
+    "CO3"
+  ],
+  "learning_objectives": [
+    {
+      "lo_uuid": "786b5eb6-f2c6-4d16-b064-95040dbc8c77",
+      "lo_id": "LO_LEC_04_1",
+      "statement": "Analyze paid social campaign configurations and measure return-on-ad-spend (ROAS) variables.",
+      "blooms_level": "analyze"
+    }
+  ],
+  "pre_requisites": [
+    "Basic commercial marketing mix (4Ps) principles"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "944dd78f-1a18-4b72-9f80-d9df3704332c",
+      "component_type": "Interactive Classroom Workshop",
+      "description": "Case Study Discussion: Inspect Nykaa's paid Instagram demographic custom targeting configurations, measuring CPC, CTR, and final ROAS metrics.",
+      "duration_minutes": 25
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "157e24e7-fce7-4b6a-9e70-3027cc3be712",
+      "reference_citations": "Chaffey, D. (2019). Digital Marketing. Chapter 3.",
+      "reading_type": "Primary Chapter"
+    }
+  ]
+}

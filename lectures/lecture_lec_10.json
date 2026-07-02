@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "63720b13-0c7d-4c6a-9dbe-2dfecadaf8c2",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_10",
+  "lecture_title": "AI in Digital Marketing: Machine Learning & Voice Search",
+  "duration_minutes": 120,
+  "target_co_ids": [
+    "CO4"
+  ],
+  "learning_objectives": [
+    {
+      "lo_uuid": "4c130cb4-496f-4119-9c05-ac4639c6c6e8",
+      "lo_id": "LO_LEC_10_1",
+      "statement": "Evaluate the business impact of artificial intelligence and machine learning in marketing campaigns.",
+      "blooms_level": "evaluate"
+    }
+  ],
+  "pre_requisites": [
+    "Basic commercial marketing mix (4Ps) principles"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "743c7e29-9176-4f29-81db-a6d028dd639c",
+      "component_type": "Interactive Classroom Workshop",
+      "description": "AI Campaign Synthesis: Prompt an LLM to generate targeted persona profiles for an educational segment, assessing accuracy, bias, and alignment risks.",
+      "duration_minutes": 25
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "e8631443-2fc8-4db2-adbc-098f59d95f94",
+      "reference_citations": "Kotler, P. (2021). Marketing 5.0. Wiley.",
+      "reading_type": "Primary Chapter"
+    }
+  ]
+}

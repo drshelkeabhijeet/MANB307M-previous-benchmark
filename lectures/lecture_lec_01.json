@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "294cb16a-9e02-4ebb-864e-93549a967757",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_01",
+  "lecture_title": "Digital Channels Strategy & The Modern Indian Economy",
+  "duration_minutes": 120,
+  "target_co_ids": [
+    "CO1"
+  ],
+  "learning_objectives": [
+    {
+      "lo_uuid": "af5326cd-701a-43a6-9796-1dc15aa74d21",
+      "lo_id": "LO_LEC_01_1",
+      "statement": "Explain the role and characteristics of digital marketing channels in consumer acquisition.",
+      "blooms_level": "understand"
+    }
+  ],
+  "pre_requisites": [
+    "Basic commercial marketing mix (4Ps) principles"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "6ae950f0-26d5-4bc7-b13e-a09ecdfb7855",
+      "component_type": "Interactive Classroom Workshop",
+      "description": "Case Study Discussion: Indian instant commerce landscapes (Swiggy Instamart vs. local Kiranas in Tier-2 Jaipur environments). Evaluate conversion times and specific geofenced ad notifications.",
+      "duration_minutes": 25
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "6c2c0263-8ca6-4943-8564-b73043a7919e",
+      "reference_citations": "Chaffey, D. (2019). Digital Marketing. Chapter 1.",
+      "reading_type": "Primary Chapter"
+    }
+  ]
+}

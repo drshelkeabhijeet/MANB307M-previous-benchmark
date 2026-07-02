@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "d66808ca-00a2-4541-b91f-0fe6cb4b8272",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_09",
+  "lecture_title": "Conversion Rate Optimization (CRO) & A/B Testing",
+  "duration_minutes": 120,
+  "target_co_ids": [
+    "CO3"
+  ],
+  "learning_objectives": [
+    {
+      "lo_uuid": "ce65978d-07e5-458c-9803-afbf3bc09a94",
+      "lo_id": "LO_LEC_09_1",
+      "statement": "Analyze landing page visual assets using multivariate split testing (A/B testing).",
+      "blooms_level": "analyze"
+    }
+  ],
+  "pre_requisites": [
+    "Basic commercial marketing mix (4Ps) principles"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "94eccdbe-e83c-42ee-84cf-3e372517a3cd",
+      "component_type": "Interactive Classroom Workshop",
+      "description": "Individual Exercise: Design an A/B testing experiment layout comparing checkout call-to-action (CTA) text and button colors, estimating sample size.",
+      "duration_minutes": 25
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "ca2a6f44-e01d-4038-bbb3-0036495f9d25",
+      "reference_citations": "Krug, S. (2014). Don't Make Me Think. Chapter 6.",
+      "reading_type": "Primary Chapter"
+    }
+  ]
+}

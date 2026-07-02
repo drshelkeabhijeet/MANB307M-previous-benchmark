@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "15f2984f-cfee-4b80-8826-e187bda5f921",
+  "lecture_uuid": "d66808ca-00a2-4541-b91f-0fe6cb4b8272",
+  "course_code": "MANB307M",
+  "design_tokens": {
+    "aspect_ratio": "16:9",
+    "visual_theme": "academic_modern_dark",
+    "primary_color": "#008080"
+  },
+  "slides": [
+    {
+      "slide_uuid": "ccca98c4-6325-4103-856e-efabb448af5d",
+      "slide_number": 1,
+      "title": "Conversion Rate Optimization (CRO) & A/B Testing (Syllabus Segment)",
+      "layout_type": "title_slide",
+      "content_blocks": [
+        {
+          "block_type": "paragraphs",
+          "block_data": [
+            "MANB307M - Graduate Business School",
+            "Syllabus Lesson ID: LEC_09"
+          ]
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 300
+      },
+      "visual_asset": {
+        "asset_type": "ai_image_prompt",
+        "asset_specification": "Clean vector grid representing Conversion Rate Optimization (CRO) & A/B Testing digital networks."
+      },
+      "speaker_notes": [
+        "Introduce the lesson core concepts and establish connections with previous courses.",
+        "Ask students how they buy services online daily."
+      ]
+    },
+    {
+      "slide_uuid": "50b27810-dc62-4172-aaf0-f0e47542ee0f",
+      "slide_number": 2,
+      "title": "Principal Concepts Coverages",
+      "layout_type": "main_points",
+      "content_blocks": [
+        {
+          "block_type": "bullet_list",
+          "block_data": [
+            "Analyze landing page visual assets using multivariate split testing (A/B testing).",
+            "Analyzing performance parameters under standard frameworks"
+          ]
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive_build",
+        "pacing_seconds": 600
+      },
+      "visual_asset": {
+        "asset_type": "mermaid_chart",
+        "asset_specification": "graph TD; A[Target] --> B[Channel Capture] --> C[LEC_09]"
+      },
+      "speaker_notes": [
+        "Focus student attention on measurable KPI parameters instead of generic reviews.",
+        "Deconstruct the core flow of this specific slide."
+      ]
+    }
+  ]
+}

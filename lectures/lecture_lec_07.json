@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "b715c29f-8c32-4e39-b0de-7ef899058c4c",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_07",
+  "lecture_title": "Email Campaigns, Automation, and List Management",
+  "duration_minutes": 120,
+  "target_co_ids": [
+    "CO2"
+  ],
+  "learning_objectives": [
+    {
+      "lo_uuid": "64a03629-92a1-45fc-a8e8-7333fd776fae",
+      "lo_id": "LO_LEC_07_1",
+      "statement": "Apply email marketing automation flows to reduce post-acquisition user churn.",
+      "blooms_level": "apply"
+    }
+  ],
+  "pre_requisites": [
+    "Basic commercial marketing mix (4Ps) principles"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "54635c53-50cf-42d7-8930-a591181cce5b",
+      "component_type": "Interactive Classroom Workshop",
+      "description": "AI Automation Funnel Design: Write detailed drip-campaign email copy and segmentation logics using ChatGPT for a mock e-commerce wellness brand.",
+      "duration_minutes": 25
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "d676abfd-30c6-4f32-ad76-369bdf014bd8",
+      "reference_citations": "Chaffey, D. (2019). Digital Marketing. Chapter 5.",
+      "reading_type": "Primary Chapter"
+    }
+  ]
+}

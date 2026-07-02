@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "93025a48-a030-4f04-839f-92f5b97ecafd",
+  "lecture_uuid": "63720b13-0c7d-4c6a-9dbe-2dfecadaf8c2",
+  "course_code": "MANB307M",
+  "design_tokens": {
+    "aspect_ratio": "16:9",
+    "visual_theme": "academic_modern_dark",
+    "primary_color": "#008080"
+  },
+  "slides": [
+    {
+      "slide_uuid": "2366fe7d-1fc2-4584-a976-23c995e9b4a2",
+      "slide_number": 1,
+      "title": "AI in Digital Marketing: Machine Learning & Voice Search (Syllabus Segment)",
+      "layout_type": "title_slide",
+      "content_blocks": [
+        {
+          "block_type": "paragraphs",
+          "block_data": [
+            "MANB307M - Graduate Business School",
+            "Syllabus Lesson ID: LEC_10"
+          ]
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 300
+      },
+      "visual_asset": {
+        "asset_type": "ai_image_prompt",
+        "asset_specification": "Clean vector grid representing AI in Digital Marketing: Machine Learning & Voice Search digital networks."
+      },
+      "speaker_notes": [
+        "Introduce the lesson core concepts and establish connections with previous courses.",
+        "Ask students how they buy services online daily."
+      ]
+    },
+    {
+      "slide_uuid": "82114342-ed22-489a-939e-895195b06f95",
+      "slide_number": 2,
+      "title": "Principal Concepts Coverages",
+      "layout_type": "main_points",
+      "content_blocks": [
+        {
+          "block_type": "bullet_list",
+          "block_data": [
+            "Evaluate the business impact of artificial intelligence and machine learning in marketing campaigns.",
+            "Analyzing performance parameters under standard frameworks"
+          ]
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive_build",
+        "pacing_seconds": 600
+      },
+      "visual_asset": {
+        "asset_type": "mermaid_chart",
+        "asset_specification": "graph TD; A[Target] --> B[Channel Capture] --> C[LEC_10]"
+      },
+      "speaker_notes": [
+        "Focus student attention on measurable KPI parameters instead of generic reviews.",
+        "Deconstruct the core flow of this specific slide."
+      ]
+    }
+  ]
+}
